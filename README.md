@@ -1,2 +1,3 @@
-# sprint3-python-project
-Sprint 3 Python Foundations — Video Game Sales Analysis
+Project Title: Video Game Sales Analysis
+Description: This project analyzes video game sales data using Python to explore trends across games, platforms, genres and regions.
+Dataset Source: Provided in the TripleTen sprint project precode as a Python list of lists.
